@@ -1,5 +1,5 @@
 # Keep-Awake-Pro
-A small system application That keeps the laptop Awake by Scheduled Triggering of mouse movements & Presence deduction is turned off
+A small system application That keeps the laptop Awake by Scheduled Triggering of mouse movements & Presence deduction turned off
 
 ## How to download and run 
 Download the zip file extra all to folder then :
